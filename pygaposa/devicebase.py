@@ -6,7 +6,7 @@ from typeguard import check_type
 
 from pygaposa.api import GaposaApi
 from pygaposa.api_types import DeviceDocument, DeviceInfo
-from pygaposa.firebase import FirestorePath
+from pygaposa.firebase import FirebaseAuthException, FirestorePath
 from pygaposa.model import Motor, Named, Updatable
 from pygaposa.poll_manager import PollMagagerConfig, PollManager
 
@@ -37,7 +37,15 @@ class DeviceBase(Updatable):
 
         self.api.setSerial(self.serial)
 
-        self.pollManager = PollManager(self.doUpdate, self.logger, config)
+        # Authentication failures are not retryable: surface them to the
+        # caller immediately instead of burning the retry budget and
+        # reporting a timeout (which would mask the need to re-authenticate).
+        self.pollManager = PollManager(
+            self.doUpdate,
+            self.logger,
+            config,
+            fatal_exceptions=(FirebaseAuthException,),
+        )
 
         self.documentRef = firestore.child("Devices").child(self.serial)
         self.scheduleRef = self.documentRef.child("Schedule")

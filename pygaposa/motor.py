@@ -31,6 +31,7 @@ class MotorImpl(Motor):
 
     async def command(self, command: Command, waitForUpdate=True):
         await self.device.api.control(command, "channel", self.id)
+        self.onCommandIssued(command)
         if waitForUpdate:
             await self.updateAfterCommand(command)
         else:

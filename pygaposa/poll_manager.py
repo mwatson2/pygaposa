@@ -49,11 +49,13 @@ class PollManager:
         poll: Callable[[], Coroutine],
         logger: Logger,
         config: PollMagagerConfig = DefaultPollManagerConfig,
+        fatal_exceptions: tuple[type[BaseException], ...] = (),
     ):
         self.poll = poll
         self.poll_interval = config["poll_interval"]
         self.poll_retries = config["poll_retries"]
         self.poll_timeout = config["poll_timeout"]
+        self.fatal_exceptions = fatal_exceptions
         self.logger = logger
         self.pollingTask: Optional[asyncio.Task[Any]] = None
         self.waiters: list[
@@ -146,6 +148,18 @@ class PollManager:
                 self.logger.error("Timeout waiting for device document update")
                 error = exc
             except Exception as exc:
+                if isinstance(exc, self.fatal_exceptions):
+                    # Retrying cannot help (e.g. revoked credentials).
+                    # Propagate immediately so the caller sees the real
+                    # failure rather than a timeout after the retry budget.
+                    self.logger.error(
+                        "Fatal error waiting for device document update: %s", exc
+                    )
+                    for _, future in self.waiters:
+                        if not future.done():
+                            future.set_exception(exc)
+                    self.waiters = []
+                    break
                 self.logger.exception("Error waiting for device document update")
                 error = exc
 

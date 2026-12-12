@@ -11,6 +11,42 @@ The format is based on `Keep a Changelog`_, and this project adheres to `Semanti
 Categories for changes are: Added, Changed, Deprecated, Removed, Fixed, Security.
 
 
+Version `0.3.0 <https://github.com/mwatson2/pygaposa/tree/0.3.0>`__
+------------------------------------------------------------------
+
+Release date: 2026-12-12.
+
+Added:
+
+- Motion state machine on ``Motor``. The Gaposa cloud reports only the last
+  command a motor processed, never live motion, so motion is now inferred in
+  the library from commands issued through it, state transitions observed
+  from the cloud, and a configurable per-motor travel-time window
+  (``Motor.set_travel_time``, default 60 s). Exposed via two new properties:
+  ``Motor.motion`` (a new ``Motion`` enum: ``OPENING`` / ``CLOSING`` /
+  ``STOPPED``) and ``Motor.position`` (``"UP"``, ``"DOWN"`` or ``None`` while
+  moving, while a stop awaits confirmation, or after a mid-travel stop).
+  Observed transitions are reconciled with pending commands: a stale reading
+  equal to the previous one is ignored, a transition matching the pending
+  command confirms it, and any other transition is adopted as an external
+  command — in particular an externally observed ``STOP`` (e.g. from the
+  RollApp app) cancels an inferred motion window immediately. Commands issued
+  on a ``Group`` feed the state machine of every member motor. This moves
+  device-domain logic previously implemented in the Home Assistant
+  integration's cover entity into the library.
+
+Fixed:
+
+- Authentication failures now fail fast instead of being retried into a
+  timeout. ``PollManager`` accepts a ``fatal_exceptions`` tuple and
+  propagates such errors to all waiters immediately; device polling marks
+  ``FirebaseAuthException`` fatal. Previously a revoked credential was
+  retried for the whole poll budget (~20 s), so callers with shorter
+  timeouts (such as the Home Assistant coordinator's 10 s limit) saw
+  ``TimeoutError`` instead of the authentication error and could never
+  trigger re-authentication.
+
+
 Version `0.2.7 <https://github.com/mwatson2/pygaposa/tree/0.2.7>`__
 ------------------------------------------------------------------
 

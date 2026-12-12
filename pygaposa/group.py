@@ -49,6 +49,8 @@ class Group(Controllable):
 
     async def command(self, command: Command, waitForUpdate=True):
         await self.device.api.control(command, "group", self.id)
+        for motor in self.motors:
+            motor.onCommandIssued(command)
         if waitForUpdate:
             await self.updateAfterCommand(command)
         else:

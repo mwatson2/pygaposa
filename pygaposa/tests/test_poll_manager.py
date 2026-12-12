@@ -122,3 +122,68 @@ async def test_cancelling_waiter_stops_background_polling(poll_manager) -> None:
     # The detached polling task is cancelled, not left running in the background.
     await asyncio.gather(polling_task, return_exceptions=True)
     assert polling_task.cancelled()
+
+
+class FatalError(Exception):
+    pass
+
+
+@pytest.fixture
+def fatal_poll_manager(mock_poll, mock_logger) -> PollManager:
+    config: PollMagagerConfig = {
+        "poll_interval": 2,
+        "poll_retries": 5,
+        "poll_timeout": 10,
+    }
+    return PollManager(
+        mock_poll, mock_logger, config, fatal_exceptions=(FatalError,)
+    )
+
+
+async def test_fatal_exception_propagates_without_retry(
+    fatal_poll_manager, mock_poll
+) -> None:
+    """A fatal error (e.g. revoked credentials) must fail fast, not retry."""
+    mock_poll.side_effect = FatalError("credentials revoked")
+
+    with pytest.raises(FatalError, match="credentials revoked"):
+        await fatal_poll_manager.wait_for_update()
+
+    # One attempt only: no retry budget is spent on a non-retryable error.
+    assert mock_poll.await_count == 1
+    assert fatal_poll_manager.waiters == []
+
+
+async def test_fatal_exception_fails_all_waiters(
+    fatal_poll_manager, mock_poll
+) -> None:
+    """Every outstanding waiter sees the fatal error."""
+    import asyncio
+
+    started = asyncio.Event()
+
+    async def failing_poll():
+        started.set()
+        await asyncio.sleep(0.01)
+        raise FatalError("credentials revoked")
+
+    mock_poll.side_effect = failing_poll
+
+    first = asyncio.ensure_future(fatal_poll_manager.wait_for_update())
+    await started.wait()
+    second = asyncio.ensure_future(fatal_poll_manager.wait_for_update())
+
+    results = await asyncio.gather(first, second, return_exceptions=True)
+    assert all(isinstance(result, FatalError) for result in results)
+
+
+async def test_non_fatal_exception_still_retries(
+    fatal_poll_manager, mock_poll
+) -> None:
+    """Errors outside the fatal set keep the existing retry behaviour."""
+    mock_poll.side_effect = [RuntimeError("blip"), None]
+    condition = MagicMock(side_effect=[True])
+
+    await fatal_poll_manager.wait_for_condition(condition)
+
+    assert mock_poll.await_count == 2
