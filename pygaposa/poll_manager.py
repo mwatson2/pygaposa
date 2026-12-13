@@ -140,8 +140,9 @@ class PollManager:
             error: Optional[BaseException] = None
             try:
                 self.logger.debug(
-                    f"Polling device document ({numConditions} conditions,"
-                    f" {self.retries} retries)"
+                    "Polling device document (%s conditions, %s retries)",
+                    numConditions,
+                    self.retries,
                 )
                 await asyncio.wait_for(self.poll(), self.poll_timeout)
             except asyncio.TimeoutError as exc:

@@ -5,10 +5,10 @@ from typing import Optional, TypeVar
 
 from pygaposa.api_types import Channel, Command
 
+# Default number of seconds a motor is assumed to keep moving after an
+# UP/DOWN command. The cloud API reports only the last command processed,
+# never live motion, so motion is inferred for a bounded window.
 DEFAULT_TRAVEL_TIME = 60.0
-"""Default number of seconds a motor is assumed to keep moving after an
-UP/DOWN command. The cloud API reports only the last command processed,
-never live motion, so motion is inferred for a bounded window."""
 
 
 class Motion(str, Enum):
@@ -201,7 +201,7 @@ class Motor(Controllable):
             self._motion_deadline = None
 
     def _isIdleAt(self, endpoint: str) -> bool:
-        """True if the motor is resting at ``endpoint`` with nothing in flight."""
+        """Return True if the motor rests at ``endpoint`` with nothing in flight."""
         return (
             self.state == endpoint
             and self._motion is Motion.STOPPED

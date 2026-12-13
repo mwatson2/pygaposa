@@ -135,9 +135,7 @@ def fatal_poll_manager(mock_poll, mock_logger) -> PollManager:
         "poll_retries": 5,
         "poll_timeout": 10,
     }
-    return PollManager(
-        mock_poll, mock_logger, config, fatal_exceptions=(FatalError,)
-    )
+    return PollManager(mock_poll, mock_logger, config, fatal_exceptions=(FatalError,))
 
 
 async def test_fatal_exception_propagates_without_retry(
@@ -154,9 +152,7 @@ async def test_fatal_exception_propagates_without_retry(
     assert fatal_poll_manager.waiters == []
 
 
-async def test_fatal_exception_fails_all_waiters(
-    fatal_poll_manager, mock_poll
-) -> None:
+async def test_fatal_exception_fails_all_waiters(fatal_poll_manager, mock_poll) -> None:
     """Every outstanding waiter sees the fatal error."""
     import asyncio
 
@@ -177,9 +173,7 @@ async def test_fatal_exception_fails_all_waiters(
     assert all(isinstance(result, FatalError) for result in results)
 
 
-async def test_non_fatal_exception_still_retries(
-    fatal_poll_manager, mock_poll
-) -> None:
+async def test_non_fatal_exception_still_retries(fatal_poll_manager, mock_poll) -> None:
     """Errors outside the fatal set keep the existing retry behaviour."""
     mock_poll.side_effect = [RuntimeError("blip"), None]
     condition = MagicMock(side_effect=[True])

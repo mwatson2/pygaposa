@@ -222,6 +222,7 @@ class TestCommandWiring:
             "Name": "Test Group",
             "Favourite": False,
             "Motors": [1, 2],
+            "Rooms": [],
             "Icon": "group_icon",
         }
         group = Group(device, "7", info)
