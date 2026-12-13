@@ -8,34 +8,34 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>pygaposa.poll_manager &#8212; pygaposa 0.2.0 documentation</title>
+    <title>pygaposa.poll_manager &#8212; pygaposa 0.3.0 documentation</title>
   
   
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
 
   
-  <link href="../../_static/vendor/fontawesome/6.5.1/css/all.min.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.1/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.1/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.1/webfonts/fa-regular-400.woff2" />
+  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/css/rtd_sphinx_search.min.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=bd9e20870c6007c4c509" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=bd9e20870c6007c4c509" />
-  <script src="../../_static/vendor/fontawesome/6.5.1/js/all.min.js?digest=bd9e20870c6007c4c509"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script data-url_root="../../" id="documentation_options" src="../../_static/documentation_options.js"></script>
     <script src="../../_static/jquery.js"></script>
@@ -58,28 +58,23 @@
 
   
   
-  <a id="pst-skip-link" class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
   <input type="checkbox"
           class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
   <input type="checkbox"
           class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
   <div class="search-button__wrapper">
     <div class="search-button__overlay"></div>
@@ -102,12 +97,14 @@
 </form></div>
   </div>
 
-  <header>
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
   
-    <div class="bd-header navbar navbar-expand-lg bd-navbar">
-    </div>
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
   
-  </header>
 
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
@@ -131,6 +128,8 @@
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="../../index.html">
   
@@ -139,14 +138,14 @@
   
   
   
-    <p class="title logo__title">pygaposa 0.2.0 documentation</p>
+    <p class="title logo__title">pygaposa 0.3.0 documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
 
  <script>
  document.write(`
-   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass"></i>
     <span class="search-button__default-text">Search</span>
     <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -157,21 +156,25 @@
     <div class="bd-toc-item navbar-nav active">
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="../../packages/modules.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
-<li class="toctree-l2 has-children"><a class="reference internal" href="../../packages/pygaposa.html">pygaposa package</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
-<li class="toctree-l3 has-children"><a class="reference internal" href="../../packages/pygaposa.tests.html">pygaposa.tests package</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../../packages/modules.html">API Reference</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="../../packages/pygaposa.html">pygaposa package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="../../packages/pygaposa.tests.html">pygaposa.tests package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.api_test.html">pygaposa.tests.api_test module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.api_test_data.html">pygaposa.tests.api_test_data module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_api_redaction.html">pygaposa.tests.test_api_redaction module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_device.html">pygaposa.tests.test_device module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_firebase.html">pygaposa.tests.test_firebase module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_firestore.html">pygaposa.tests.test_firestore module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_firestore_path.html">pygaposa.tests.test_firestore_path module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_gaposa.html">pygaposa.tests.test_gaposa module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_group.html">pygaposa.tests.test_group module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_motion.html">pygaposa.tests.test_motion module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_motor.html">pygaposa.tests.test_motor module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_poll_manager.html">pygaposa.tests.test_poll_manager module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_room.html">pygaposa.tests.test_room module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="../../packages/pygaposa.tests.test_schedule.html">pygaposa.tests.test_schedule module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l3"><a class="reference internal" href="../../packages/pygaposa.api.html">pygaposa.api module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../packages/pygaposa.api_types.html">pygaposa.api_types module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../packages/pygaposa.client.html">pygaposa.client module</a></li>
@@ -187,10 +190,10 @@
 <li class="toctree-l3"><a class="reference internal" href="../../packages/pygaposa.room.html">pygaposa.room module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../packages/pygaposa.schedule.html">pygaposa.schedule module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l2"><a class="reference internal" href="../../packages/setup.html">setup module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l1"><a class="reference internal" href="../../changelog.html">Changelog</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../py-modindex.html">Module Index</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../../genindex.html">Index</a></li>
@@ -209,7 +212,7 @@
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -218,14 +221,14 @@
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -255,10 +258,10 @@
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
   </button>
 `);
 </script>
@@ -266,7 +269,7 @@ document.write(`
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
   </button>
 `);
@@ -297,39 +300,39 @@ document.write(`
                 <article class="bd-article">
                   
   <h1>Source code for pygaposa.poll_manager</h1><div class="highlight"><pre>
-<span></span><span class="kn">import</span> <span class="nn">asyncio</span>
-<span class="kn">from</span> <span class="nn">logging</span> <span class="kn">import</span> <span class="n">Logger</span>
-<span class="kn">from</span> <span class="nn">typing</span> <span class="kn">import</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">Coroutine</span><span class="p">,</span> <span class="n">Optional</span><span class="p">,</span> <span class="n">TypedDict</span>
+<span></span><span class="kn">import</span><span class="w"> </span><span class="nn">asyncio</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">logging</span><span class="w"> </span><span class="kn">import</span> <span class="n">Logger</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Any</span><span class="p">,</span> <span class="n">Callable</span><span class="p">,</span> <span class="n">Coroutine</span><span class="p">,</span> <span class="n">Optional</span><span class="p">,</span> <span class="n">TypedDict</span>
 
 <span class="n">POLL_INTERVAL</span> <span class="o">=</span> <span class="mi">2</span>  <span class="c1"># seconds</span>
-<span class="n">POLL_RETRIES</span> <span class="o">=</span> <span class="mi">5</span>
-<span class="n">POLL_TIMEOUT</span> <span class="o">=</span> <span class="mi">10</span>  <span class="c1"># seconds</span>
+<span class="n">POLL_RETRIES</span> <span class="o">=</span> <span class="mi">10</span>
+<span class="n">POLL_TIMEOUT</span> <span class="o">=</span> <span class="mi">20</span>  <span class="c1"># seconds</span>
 
 
-<div class="viewcode-block" id="PollMagagerConfig"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollMagagerConfig">[docs]</a><span class="k">class</span> <span class="nc">PollMagagerConfig</span><span class="p">(</span><span class="n">TypedDict</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="viewcode-block" id="PollMagagerConfig"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollMagagerConfig">[docs]</a><span class="k">class</span><span class="w"> </span><span class="nc">PollMagagerConfig</span><span class="p">(</span><span class="n">TypedDict</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Configuration for PollManager.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Interval between polls in seconds.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Interval between polls in seconds."""</span>
     <span class="n">poll_interval</span><span class="p">:</span> <span class="nb">int</span>
 
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Number of times to retry a poll before giving up.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Number of times to retry a poll before giving up."""</span>
     <span class="n">poll_retries</span><span class="p">:</span> <span class="nb">int</span>
 
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Timeout for a single poll in seconds.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Timeout for a single poll in seconds."""</span>
     <span class="n">poll_timeout</span><span class="p">:</span> <span class="nb">int</span></div>
 
 
 <span class="n">DefaultPollManagerConfig</span><span class="p">:</span> <span class="n">PollMagagerConfig</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;poll_interval&quot;</span><span class="p">:</span> <span class="n">POLL_INTERVAL</span><span class="p">,</span>
-    <span class="s2">&quot;poll_retries&quot;</span><span class="p">:</span> <span class="n">POLL_RETRIES</span><span class="p">,</span>
-    <span class="s2">&quot;poll_timeout&quot;</span><span class="p">:</span> <span class="n">POLL_TIMEOUT</span><span class="p">,</span>
+    <span class="s2">"poll_interval"</span><span class="p">:</span> <span class="n">POLL_INTERVAL</span><span class="p">,</span>
+    <span class="s2">"poll_retries"</span><span class="p">:</span> <span class="n">POLL_RETRIES</span><span class="p">,</span>
+    <span class="s2">"poll_timeout"</span><span class="p">:</span> <span class="n">POLL_TIMEOUT</span><span class="p">,</span>
 <span class="p">}</span>
 
 
-<div class="viewcode-block" id="PollManager"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager">[docs]</a><span class="k">class</span> <span class="nc">PollManager</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="viewcode-block" id="PollManager"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager">[docs]</a><span class="k">class</span><span class="w"> </span><span class="nc">PollManager</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Class for managing polling in response to a request and until a condition is met.</span>
 
 <span class="sd">    The poll method should return a coroutine that polls the remote state. This class</span>
@@ -341,79 +344,165 @@ document.write(`
 <span class="sd">    method will perform the poll until the condition is met. The condition is a callback</span>
 <span class="sd">    that returns True when the polling should stop. The condition is checked after each</span>
 <span class="sd">    poll.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span>
         <span class="n">poll</span><span class="p">:</span> <span class="n">Callable</span><span class="p">[[],</span> <span class="n">Coroutine</span><span class="p">],</span>
         <span class="n">logger</span><span class="p">:</span> <span class="n">Logger</span><span class="p">,</span>
         <span class="n">config</span><span class="p">:</span> <span class="n">PollMagagerConfig</span> <span class="o">=</span> <span class="n">DefaultPollManagerConfig</span><span class="p">,</span>
+        <span class="n">fatal_exceptions</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">[</span><span class="nb">type</span><span class="p">[</span><span class="ne">BaseException</span><span class="p">],</span> <span class="o">...</span><span class="p">]</span> <span class="o">=</span> <span class="p">(),</span>
     <span class="p">):</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">poll</span> <span class="o">=</span> <span class="n">poll</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">poll_interval</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;poll_interval&quot;</span><span class="p">]</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">poll_retries</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;poll_retries&quot;</span><span class="p">]</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">poll_timeout</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">&quot;poll_timeout&quot;</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">poll_interval</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">"poll_interval"</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">poll_retries</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">"poll_retries"</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">poll_timeout</span> <span class="o">=</span> <span class="n">config</span><span class="p">[</span><span class="s2">"poll_timeout"</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">fatal_exceptions</span> <span class="o">=</span> <span class="n">fatal_exceptions</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">logger</span> <span class="o">=</span> <span class="n">logger</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">asyncio</span><span class="o">.</span><span class="n">Task</span><span class="p">[</span><span class="n">Any</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">tuple</span><span class="p">[</span><span class="n">Optional</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]],</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">Event</span><span class="p">]]</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span>
+            <span class="nb">tuple</span><span class="p">[</span><span class="n">Optional</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]],</span> <span class="s2">"asyncio.Future[None]"</span><span class="p">]</span>
+        <span class="p">]</span> <span class="o">=</span> <span class="p">[]</span>
 
-<div class="viewcode-block" id="PollManager.wait_for_update"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.wait_for_update">[docs]</a>    <span class="k">async</span> <span class="k">def</span> <span class="nf">wait_for_update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="viewcode-block" id="PollManager.wait_for_update"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.wait_for_update">[docs]</a>    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">wait_for_update</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Fetch the device document.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">await</span> <span class="bp">self</span><span class="o">.</span><span class="n">wait_for_condition</span><span class="p">()</span></div>
 
-<div class="viewcode-block" id="PollManager.wait_for_condition"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.wait_for_condition">[docs]</a>    <span class="k">async</span> <span class="k">def</span> <span class="nf">wait_for_condition</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">condition</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="viewcode-block" id="PollManager.close"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.close">[docs]</a>    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">close</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Cancel any in-progress polling and fail outstanding waiters.</span>
+
+<span class="sd">        Used when shutting down so that a polling task started for a</span>
+<span class="sd">        fire-and-forget command does not keep running (and does not emit</span>
+<span class="sd">        unhandled exceptions) after the owner has been closed.</span>
+<span class="sd">        """</span>
+        <span class="n">task</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="o">=</span> <span class="kc">None</span>
+
+        <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">future</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="n">future</span><span class="o">.</span><span class="n">done</span><span class="p">():</span>
+                <span class="n">future</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="k">if</span> <span class="n">task</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">task</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+            <span class="k">try</span><span class="p">:</span>
+                <span class="k">await</span> <span class="n">task</span>
+            <span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">CancelledError</span><span class="p">:</span>
+                <span class="k">pass</span></div>
+
+<div class="viewcode-block" id="PollManager.add_condition"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.add_condition">[docs]</a>    <span class="k">def</span><span class="w"> </span><span class="nf">add_condition</span><span class="p">(</span>
+        <span class="bp">self</span><span class="p">,</span> <span class="n">condition</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span>
+    <span class="p">)</span> <span class="o">-&gt;</span> <span class="s2">"asyncio.Future[None]"</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Poll the device document until the callback returns True or just once.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
-        <span class="n">event</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">Event</span><span class="p">()</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">condition</span><span class="p">,</span> <span class="n">event</span><span class="p">))</span>
+<span class="sd">        """</span>
+        <span class="n">future</span><span class="p">:</span> <span class="s2">"asyncio.Future[None]"</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">get_event_loop</span><span class="p">()</span><span class="o">.</span><span class="n">create_future</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="n">condition</span><span class="p">,</span> <span class="n">future</span><span class="p">))</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">retries</span> <span class="o">=</span> <span class="mi">0</span>
 
         <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
             <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="o">=</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">create_task</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">execute</span><span class="p">())</span>
 
-        <span class="k">await</span> <span class="n">event</span><span class="o">.</span><span class="n">wait</span><span class="p">()</span></div>
+        <span class="k">return</span> <span class="n">future</span></div>
 
-<div class="viewcode-block" id="PollManager.execute"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.execute">[docs]</a>    <span class="k">async</span> <span class="k">def</span> <span class="nf">execute</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<div class="viewcode-block" id="PollManager.wait_for_condition"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.wait_for_condition">[docs]</a>    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">wait_for_condition</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">condition</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Callable</span><span class="p">[[],</span> <span class="nb">bool</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
+<span class="sd">        Poll the device document until the callback returns True or just once.</span>
+
+<span class="sd">        If polling ultimately fails (the poll raises on every attempt until the</span>
+<span class="sd">        retry limit is reached), the originating exception is propagated to the</span>
+<span class="sd">        caller rather than being silently swallowed.</span>
+
+<span class="sd">        If the caller is cancelled (e.g. an outer timeout expires) this waiter is</span>
+<span class="sd">        removed and, when it is the last outstanding waiter, the background</span>
+<span class="sd">        polling task is cancelled too. This prevents a detached poll from</span>
+<span class="sd">        continuing to run — and later notifying listeners with stale data —</span>
+<span class="sd">        after the caller has given up.</span>
+<span class="sd">        """</span>
+        <span class="n">future</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">add_condition</span><span class="p">(</span><span class="n">condition</span><span class="p">)</span>
+        <span class="k">try</span><span class="p">:</span>
+            <span class="k">await</span> <span class="n">future</span>
+        <span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">CancelledError</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="o">=</span> <span class="p">[</span>
+                <span class="p">(</span><span class="n">cond</span><span class="p">,</span> <span class="n">fut</span><span class="p">)</span> <span class="k">for</span> <span class="n">cond</span><span class="p">,</span> <span class="n">fut</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="k">if</span> <span class="n">fut</span> <span class="ow">is</span> <span class="ow">not</span> <span class="n">future</span>
+            <span class="p">]</span>
+            <span class="k">if</span> <span class="ow">not</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="ow">and</span> <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span><span class="o">.</span><span class="n">cancel</span><span class="p">()</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="o">=</span> <span class="kc">None</span>
+            <span class="k">raise</span></div>
+
+<div class="viewcode-block" id="PollManager.execute"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.execute">[docs]</a>    <span class="k">async</span> <span class="k">def</span><span class="w"> </span><span class="nf">execute</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Poll the device document until all callbacks return True.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">while</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span>
             <span class="n">numConditions</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">numConditions</span><span class="p">()</span>
+            <span class="n">error</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="ne">BaseException</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span>
             <span class="k">try</span><span class="p">:</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">debug</span><span class="p">(</span>
+                    <span class="s2">"Polling device document (</span><span class="si">%s</span><span class="s2"> conditions, </span><span class="si">%s</span><span class="s2"> retries)"</span><span class="p">,</span>
+                    <span class="n">numConditions</span><span class="p">,</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">retries</span><span class="p">,</span>
+                <span class="p">)</span>
                 <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">wait_for</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">poll</span><span class="p">(),</span> <span class="bp">self</span><span class="o">.</span><span class="n">poll_timeout</span><span class="p">)</span>
-            <span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">TimeoutError</span><span class="p">:</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">&quot;Timeout waiting for device document update&quot;</span><span class="p">)</span>
-            <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Error </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2"> waiting for device document update&quot;</span><span class="p">)</span>
+            <span class="k">except</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">TimeoutError</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">"Timeout waiting for device document update"</span><span class="p">)</span>
+                <span class="n">error</span> <span class="o">=</span> <span class="n">exc</span>
+            <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">exc</span><span class="p">:</span>
+                <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">exc</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">fatal_exceptions</span><span class="p">):</span>
+                    <span class="c1"># Retrying cannot help (e.g. revoked credentials).</span>
+                    <span class="c1"># Propagate immediately so the caller sees the real</span>
+                    <span class="c1"># failure rather than a timeout after the retry budget.</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span>
+                        <span class="s2">"Fatal error waiting for device document update: </span><span class="si">%s</span><span class="s2">"</span><span class="p">,</span> <span class="n">exc</span>
+                    <span class="p">)</span>
+                    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">future</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span>
+                        <span class="k">if</span> <span class="ow">not</span> <span class="n">future</span><span class="o">.</span><span class="n">done</span><span class="p">():</span>
+                            <span class="n">future</span><span class="o">.</span><span class="n">set_exception</span><span class="p">(</span><span class="n">exc</span><span class="p">)</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="o">=</span> <span class="p">[]</span>
+                    <span class="k">break</span>
+                <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">exception</span><span class="p">(</span><span class="s2">"Error waiting for device document update"</span><span class="p">)</span>
+                <span class="n">error</span> <span class="o">=</span> <span class="n">exc</span>
 
             <span class="n">sleep</span> <span class="o">=</span> <span class="n">numConditions</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">numConditions</span><span class="p">()</span>
 
-            <span class="n">met</span> <span class="o">=</span> <span class="p">[</span>
-                <span class="p">(</span><span class="n">condition</span><span class="p">,</span> <span class="n">event</span><span class="p">)</span>
-                <span class="k">for</span> <span class="n">condition</span><span class="p">,</span> <span class="n">event</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span>
-                <span class="k">if</span> <span class="n">condition</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">condition</span><span class="p">()</span>
-            <span class="p">]</span>
+            <span class="c1"># Only settle waiters when the poll succeeded; a failed poll leaves</span>
+            <span class="c1"># the device state stale, so its conditions must not be evaluated.</span>
+            <span class="k">if</span> <span class="n">error</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">met</span> <span class="o">=</span> <span class="p">[</span>
+                    <span class="p">(</span><span class="n">condition</span><span class="p">,</span> <span class="n">future</span><span class="p">)</span>
+                    <span class="k">for</span> <span class="n">condition</span><span class="p">,</span> <span class="n">future</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span>
+                    <span class="k">if</span> <span class="n">condition</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">condition</span><span class="p">()</span>
+                <span class="p">]</span>
 
-            <span class="k">for</span> <span class="n">condition</span><span class="p">,</span> <span class="n">event</span> <span class="ow">in</span> <span class="n">met</span><span class="p">:</span>
-                <span class="n">event</span><span class="o">.</span><span class="n">set</span><span class="p">()</span>
-                <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="o">.</span><span class="n">remove</span><span class="p">((</span><span class="n">condition</span><span class="p">,</span> <span class="n">event</span><span class="p">))</span>
+                <span class="k">for</span> <span class="n">condition</span><span class="p">,</span> <span class="n">future</span> <span class="ow">in</span> <span class="n">met</span><span class="p">:</span>
+                    <span class="k">if</span> <span class="ow">not</span> <span class="n">future</span><span class="o">.</span><span class="n">done</span><span class="p">():</span>
+                        <span class="n">future</span><span class="o">.</span><span class="n">set_result</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="o">.</span><span class="n">remove</span><span class="p">((</span><span class="n">condition</span><span class="p">,</span> <span class="n">future</span><span class="p">))</span>
 
-            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="ow">and</span> <span class="n">sleep</span><span class="p">:</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="ow">and</span> <span class="p">(</span><span class="n">sleep</span> <span class="ow">or</span> <span class="n">error</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">):</span>
                 <span class="bp">self</span><span class="o">.</span><span class="n">retries</span> <span class="o">+=</span> <span class="mi">1</span>
                 <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">retries</span> <span class="o">&gt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">poll_retries</span><span class="p">:</span>
-                    <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">&quot;Exceeded polling retries&quot;</span><span class="p">)</span>
-                    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">event</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span>
-                        <span class="n">event</span><span class="o">.</span><span class="n">set</span><span class="p">()</span>
+                    <span class="c1"># Give up. Propagate the failure to the waiters if the poll</span>
+                    <span class="c1"># was failing, otherwise complete them (the condition simply</span>
+                    <span class="c1"># never became true within the retry budget).</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">logger</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">"Exceeded polling retries"</span><span class="p">)</span>
+                    <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">future</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span><span class="p">:</span>
+                        <span class="k">if</span> <span class="n">future</span><span class="o">.</span><span class="n">done</span><span class="p">():</span>
+                            <span class="k">continue</span>
+                        <span class="k">if</span> <span class="n">error</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                            <span class="n">future</span><span class="o">.</span><span class="n">set_exception</span><span class="p">(</span><span class="n">error</span><span class="p">)</span>
+                        <span class="k">else</span><span class="p">:</span>
+                            <span class="n">future</span><span class="o">.</span><span class="n">set_result</span><span class="p">(</span><span class="kc">None</span><span class="p">)</span>
                     <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="o">=</span> <span class="p">[]</span>
                 <span class="k">else</span><span class="p">:</span>
                     <span class="k">await</span> <span class="n">asyncio</span><span class="o">.</span><span class="n">sleep</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">poll_interval</span><span class="p">)</span>
 
         <span class="bp">self</span><span class="o">.</span><span class="n">pollingTask</span> <span class="o">=</span> <span class="kc">None</span></div>
 
-<div class="viewcode-block" id="PollManager.numConditions"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.numConditions">[docs]</a>    <span class="k">def</span> <span class="nf">numConditions</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+<div class="viewcode-block" id="PollManager.numConditions"><a class="viewcode-back" href="../../packages/pygaposa.poll_manager.html#pygaposa.poll_manager.PollManager.numConditions">[docs]</a>    <span class="k">def</span><span class="w"> </span><span class="nf">numConditions</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
         <span class="k">return</span> <span class="nb">len</span><span class="p">([</span><span class="n">waiter</span> <span class="k">for</span> <span class="n">waiter</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">waiters</span> <span class="k">if</span> <span class="n">waiter</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">])</span></div></div>
 </pre></div>
 
@@ -424,7 +513,7 @@ document.write(`
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
 </div>
@@ -433,8 +522,6 @@ document.write(`
             </div>
             
             
-              
-                <div class="bd-sidebar-secondary bd-toc"></div>
               
             
           </div>
@@ -455,7 +542,7 @@ By Mark Watson
 
   <p class="copyright">
     
-      © Copyright 2024, Mark Watson.
+      © Copyright 2026, Mark Watson.
       <br/>
     
   </p>
@@ -479,8 +566,8 @@ By Mark Watson
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=bd9e20870c6007c4c509"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=bd9e20870c6007c4c509"></script>
+  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
 
   <footer class="bd-footer">
   </footer>

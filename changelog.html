@@ -9,34 +9,34 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 
-    <title>Changelog &#8212; pygaposa 0.2.0 documentation</title>
+    <title>Changelog &#8212; pygaposa 0.3.0 documentation</title>
   
   
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
 
   
-  <link href="_static/vendor/fontawesome/6.5.1/css/all.min.css?digest=bd9e20870c6007c4c509" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-regular-400.woff2" />
+  <link href="_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
+<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css" />
     <link rel="stylesheet" type="text/css" href="_static/css/rtd_sphinx_search.min.css" />
   
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=bd9e20870c6007c4c509" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=bd9e20870c6007c4c509" />
-  <script src="_static/vendor/fontawesome/6.5.1/js/all.min.js?digest=bd9e20870c6007c4c509"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
+  <script src="_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
 
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
     <script src="_static/jquery.js"></script>
@@ -61,28 +61,23 @@
 
   
   
-  <a id="pst-skip-link" class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
   
   <div id="pst-scroll-pixel-helper"></div>
-
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
 
   
   <input type="checkbox"
           class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
+          id="pst-primary-sidebar-checkbox"/>
+  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
   <input type="checkbox"
           class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
+          id="pst-secondary-sidebar-checkbox"/>
+  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
   <div class="search-button__wrapper">
     <div class="search-button__overlay"></div>
@@ -105,19 +100,19 @@
 </form></div>
   </div>
 
-  <header>
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
   
-    <div class="bd-header navbar navbar-expand-lg bd-navbar">
-    </div>
+    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    </header>
   
-  </header>
 
   <div class="bd-container">
     <div class="bd-container__inner bd-page-width">
       
       
-      
-        
       
       <div class="bd-sidebar-primary bd-sidebar">
         
@@ -134,6 +129,8 @@
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="index.html">
   
@@ -142,14 +139,14 @@
   
   
   
-    <p class="title logo__title">pygaposa 0.2.0 documentation</p>
+    <p class="title logo__title">pygaposa 0.3.0 documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
 
  <script>
  document.write(`
-   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass"></i>
     <span class="search-button__default-text">Search</span>
     <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
@@ -160,21 +157,25 @@
     <div class="bd-toc-item navbar-nav active">
         <p aria-level="2" class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current nav bd-sidenav">
-<li class="toctree-l1 has-children"><a class="reference internal" href="packages/modules.html">API Reference</a><input class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-1"><i class="fa-solid fa-chevron-down"></i></label><ul>
-<li class="toctree-l2 has-children"><a class="reference internal" href="packages/pygaposa.html">pygaposa package</a><input class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-2"><i class="fa-solid fa-chevron-down"></i></label><ul>
-<li class="toctree-l3 has-children"><a class="reference internal" href="packages/pygaposa.tests.html">pygaposa.tests package</a><input class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" type="checkbox"/><label class="toctree-toggle" for="toctree-checkbox-3"><i class="fa-solid fa-chevron-down"></i></label><ul>
+<li class="toctree-l1 has-children"><a class="reference internal" href="packages/modules.html">API Reference</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2 has-children"><a class="reference internal" href="packages/pygaposa.html">pygaposa package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l3 has-children"><a class="reference internal" href="packages/pygaposa.tests.html">pygaposa.tests package</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.api_test.html">pygaposa.tests.api_test module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.api_test_data.html">pygaposa.tests.api_test_data module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_api_redaction.html">pygaposa.tests.test_api_redaction module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_device.html">pygaposa.tests.test_device module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_firebase.html">pygaposa.tests.test_firebase module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_firestore.html">pygaposa.tests.test_firestore module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_firestore_path.html">pygaposa.tests.test_firestore_path module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_gaposa.html">pygaposa.tests.test_gaposa module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_group.html">pygaposa.tests.test_group module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_motion.html">pygaposa.tests.test_motion module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_motor.html">pygaposa.tests.test_motor module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_poll_manager.html">pygaposa.tests.test_poll_manager module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_room.html">pygaposa.tests.test_room module</a></li>
 <li class="toctree-l4"><a class="reference internal" href="packages/pygaposa.tests.test_schedule.html">pygaposa.tests.test_schedule module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l3"><a class="reference internal" href="packages/pygaposa.api.html">pygaposa.api module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="packages/pygaposa.api_types.html">pygaposa.api_types module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="packages/pygaposa.client.html">pygaposa.client module</a></li>
@@ -190,10 +191,10 @@
 <li class="toctree-l3"><a class="reference internal" href="packages/pygaposa.room.html">pygaposa.room module</a></li>
 <li class="toctree-l3"><a class="reference internal" href="packages/pygaposa.schedule.html">pygaposa.schedule module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l2"><a class="reference internal" href="packages/setup.html">setup module</a></li>
 </ul>
-</li>
+</details></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Changelog</a></li>
 <li class="toctree-l1"><a class="reference internal" href="py-modindex.html">Module Index</a></li>
 <li class="toctree-l1"><a class="reference internal" href="genindex.html">Index</a></li>
@@ -212,7 +213,7 @@
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -221,14 +222,14 @@
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -306,10 +307,10 @@
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
   </button>
 `);
 </script>
@@ -317,14 +318,14 @@ document.write(`
 
 <script>
 document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
   </button>
 `);
 </script>
-<label class="sidebar-toggle secondary-toggle btn btn-sm" for="__secondary"title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
-</label>
+</button>
 </div></div>
       
     </div>
@@ -345,7 +346,10 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-1-0">Version 0.1.0</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-3-0">Version 0.3.0</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-7">Version 0.2.7</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-6">Version 0.2.6</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-5">Version 0.2.5</a></li>
 </ul>
             </nav>
         </div>
@@ -362,10 +366,109 @@ document.write(`
 <p>All notable changes to package_name will be documented here.</p>
 <p>The format is based on <a class="reference external" href="https://keepachangelog.com/en/1.0.0/">Keep a Changelog</a>, and this project adheres to <a class="reference external" href="https://semver.org/spec/v2.0.0.html">Semantic Versioning</a>.</p>
 <p>Categories for changes are: Added, Changed, Deprecated, Removed, Fixed, Security.</p>
-<section id="version-0-1-0">
-<h2>Version <a class="reference external" href="https://github.com/your_organisation/package_name/tree/0.1.0">0.1.0</a><a class="headerlink" href="#version-0-1-0" title="Permalink to this heading">#</a></h2>
-<p>Release date: YYYY-MM-DD.
-Initial release (to be released).</p>
+<section id="version-0-3-0">
+<h2>Version <a class="reference external" href="https://github.com/mwatson2/pygaposa/tree/0.3.0">0.3.0</a><a class="headerlink" href="#version-0-3-0" title="Permalink to this heading">#</a></h2>
+<p>Release date: 2026-12-12.</p>
+<p>Added:</p>
+<ul class="simple">
+<li><p>Motion state machine on <code class="docutils literal notranslate"><span class="pre">Motor</span></code>. The Gaposa cloud reports only the last
+command a motor processed, never live motion, so motion is now inferred in
+the library from commands issued through it, state transitions observed
+from the cloud, and a configurable per-motor travel-time window
+(<code class="docutils literal notranslate"><span class="pre">Motor.set_travel_time</span></code>, default 60 s). Exposed via two new properties:
+<code class="docutils literal notranslate"><span class="pre">Motor.motion</span></code> (a new <code class="docutils literal notranslate"><span class="pre">Motion</span></code> enum: <code class="docutils literal notranslate"><span class="pre">OPENING</span></code> / <code class="docutils literal notranslate"><span class="pre">CLOSING</span></code> /
+<code class="docutils literal notranslate"><span class="pre">STOPPED</span></code>) and <code class="docutils literal notranslate"><span class="pre">Motor.position</span></code> (<code class="docutils literal notranslate"><span class="pre">&quot;UP&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;DOWN&quot;</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code> while
+moving, while a stop awaits confirmation, or after a mid-travel stop).
+Observed transitions are reconciled with pending commands: a stale reading
+equal to the previous one is ignored, a transition matching the pending
+command confirms it, and any other transition is adopted as an external
+command — in particular an externally observed <code class="docutils literal notranslate"><span class="pre">STOP</span></code> (e.g. from the
+RollApp app) cancels an inferred motion window immediately. Commands issued
+on a <code class="docutils literal notranslate"><span class="pre">Group</span></code> feed the state machine of every member motor. This moves
+device-domain logic previously implemented in the Home Assistant
+integration’s cover entity into the library.</p></li>
+</ul>
+<p>Fixed:</p>
+<ul class="simple">
+<li><p>Authentication failures now fail fast instead of being retried into a
+timeout. <code class="docutils literal notranslate"><span class="pre">PollManager</span></code> accepts a <code class="docutils literal notranslate"><span class="pre">fatal_exceptions</span></code> tuple and
+propagates such errors to all waiters immediately; device polling marks
+<code class="docutils literal notranslate"><span class="pre">FirebaseAuthException</span></code> fatal. Previously a revoked credential was
+retried for the whole poll budget (~20 s), so callers with shorter
+timeouts (such as the Home Assistant coordinator’s 10 s limit) saw
+<code class="docutils literal notranslate"><span class="pre">TimeoutError</span></code> instead of the authentication error and could never
+trigger re-authentication.</p></li>
+</ul>
+</section>
+<section id="version-0-2-7">
+<h2>Version <a class="reference external" href="https://github.com/mwatson2/pygaposa/tree/0.2.7">0.2.7</a><a class="headerlink" href="#version-0-2-7" title="Permalink to this heading">#</a></h2>
+<p>Release date: 2026-07-14.</p>
+<p>Security:</p>
+<ul class="simple">
+<li><p>Do not log Firebase request URLs verbatim. <code class="docutils literal notranslate"><span class="pre">FirebaseAuth.sign_in</span></code>,
+<code class="docutils literal notranslate"><span class="pre">FirebaseAuth.refresh_id_token</span></code> and <code class="docutils literal notranslate"><span class="pre">Firestore._get</span></code> previously logged the
+raw <code class="docutils literal notranslate"><span class="pre">ClientResponse</span></code> at debug level; the sign-in and token-refresh URLs
+include <code class="docutils literal notranslate"><span class="pre">?key=&lt;api</span> <span class="pre">key&gt;</span></code>, so enabling debug logging leaked the configured
+Firebase API key. These now log only the method, query-stripped URL and
+status.</p></li>
+</ul>
+<p>Fixed:</p>
+<ul class="simple">
+<li><p>Make polling cancellation-safe. When a caller of <code class="docutils literal notranslate"><span class="pre">Device.update()</span></code> /
+<code class="docutils literal notranslate"><span class="pre">PollManager.wait_for_condition()</span></code> is cancelled (e.g. an outer timeout
+expires), the waiter is now removed and the detached background polling task
+is cancelled when it was the last waiter. Previously the poll continued in the
+background and could later notify listeners with stale data after the caller
+had given up.</p></li>
+</ul>
+</section>
+<section id="version-0-2-6">
+<h2>Version <a class="reference external" href="https://github.com/mwatson2/pygaposa/tree/0.2.6">0.2.6</a><a class="headerlink" href="#version-0-2-6" title="Permalink to this heading">#</a></h2>
+<p>Release date: 2026-07-14.</p>
+<p>Fixed:</p>
+<ul class="simple">
+<li><p>Track and finalize fire-and-forget command-poll tasks. <code class="docutils literal notranslate"><span class="pre">Motor</span></code>/<code class="docutils literal notranslate"><span class="pre">Group</span></code>
+commands issued with <code class="docutils literal notranslate"><span class="pre">waitForUpdate=False</span></code> previously created untracked
+<code class="docutils literal notranslate"><span class="pre">asyncio</span></code> tasks. These are now tracked on the device, their failures are
+logged instead of surfacing as “Task exception was never retrieved” errors
+(which could otherwise occur during an outage now that polling failures
+propagate), and they are cancelled by <code class="docutils literal notranslate"><span class="pre">Gaposa.close()</span></code> so nothing keeps
+polling after shutdown.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">Gaposa.close()</span></code> now cancels each device’s outstanding background tasks and
+stops its polling before closing the session. <code class="docutils literal notranslate"><span class="pre">PollManager</span></code> gained a
+<code class="docutils literal notranslate"><span class="pre">close()</span></code> method to support this.</p></li>
+</ul>
+</section>
+<section id="version-0-2-5">
+<h2>Version <a class="reference external" href="https://github.com/mwatson2/pygaposa/tree/0.2.5">0.2.5</a><a class="headerlink" href="#version-0-2-5" title="Permalink to this heading">#</a></h2>
+<p>Release date: 2026-07-13.</p>
+<p>Security:</p>
+<ul class="simple">
+<li><p>Redact the <code class="docutils literal notranslate"><span class="pre">authorization</span></code> (Firebase bearer token) and <code class="docutils literal notranslate"><span class="pre">auth</span></code> headers
+before writing request headers to the debug log, so enabling debug logging no
+longer leaks reusable credentials.</p></li>
+<li><p>Remove the module-level <code class="docutils literal notranslate"><span class="pre">logging.basicConfig(level=logging.DEBUG)</span></code> calls so
+the library no longer forces global debug logging on the consuming
+application.</p></li>
+</ul>
+<p>Fixed:</p>
+<ul class="simple">
+<li><p>Reuse the caller-supplied <code class="docutils literal notranslate"><span class="pre">aiohttp</span></code> session for Firebase requests instead of
+letting <code class="docutils literal notranslate"><span class="pre">FirebaseApp</span></code> create its own, and close the session on
+<code class="docutils literal notranslate"><span class="pre">Gaposa.close()</span></code>. Previously a separate Firebase session was created and
+never closed, leaking a session per login/entry.</p></li>
+<li><p>Propagate polling failures. <code class="docutils literal notranslate"><span class="pre">PollManager.execute()</span></code> no longer swallows every
+exception; if polling keeps failing until the retry limit is reached, the
+originating exception is raised to the caller (so <code class="docutils literal notranslate"><span class="pre">Gaposa.update()</span></code> fails
+instead of returning stale/empty data).</p></li>
+</ul>
+<p>Changed:</p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">Gaposa.update()</span></code> no longer fires the per-device listeners by default (bulk
+refreshes accept a <code class="docutils literal notranslate"><span class="pre">notifyListeners</span></code> flag). Command-driven polls still
+notify listeners. This avoids publishing a redundant intermediate update per
+device on every scheduled refresh.</p></li>
+</ul>
 </section>
 </section>
 
@@ -377,7 +480,7 @@ Initial release (to be released).</p>
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="left-prev"
@@ -414,7 +517,10 @@ Initial release (to be released).</p>
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-1-0">Version 0.1.0</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-3-0">Version 0.3.0</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-7">Version 0.2.7</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-6">Version 0.2.6</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#version-0-2-5">Version 0.2.5</a></li>
 </ul>
   </nav></div>
 
@@ -439,7 +545,7 @@ By Mark Watson
 
   <p class="copyright">
     
-      © Copyright 2024, Mark Watson.
+      © Copyright 2026, Mark Watson.
       <br/>
     
   </p>
@@ -463,8 +569,8 @@ By Mark Watson
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=bd9e20870c6007c4c509"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=bd9e20870c6007c4c509"></script>
+  <script src="_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
+<script src="_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
 
   <footer class="bd-footer">
   </footer>
