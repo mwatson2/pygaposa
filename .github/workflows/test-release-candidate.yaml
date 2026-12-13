@@ -47,13 +47,13 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ubuntu-latest, windows-latest]
+        # Linux pinned to 24.04: no Python 3.9 builds for 26.04.
+        os: [ubuntu-24.04, windows-latest]
         python-version: ["3.9", "3.10", "3.11"]
         include:
+          # macOS runners are ARM; no 3.9 builds exist for them.
           - os: macos-latest
-            python-version: "3.9"
-          - os: macos-latest
-            python-version: "3.9"
+            python-version: "3.11"
     env:
       OS: ${{ matrix.os }}
       PYTHON: ${{ matrix.python-version }}

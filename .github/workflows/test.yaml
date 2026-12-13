@@ -22,7 +22,9 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [ubuntu-latest]
+        # Pinned to 24.04: actions/python-versions has no 3.9 builds for
+        # ubuntu-latest (26.04).
+        os: [ubuntu-24.04]
         python-version: ["3.9", "3.10", "3.11"]
         include:
           - os: windows-latest
